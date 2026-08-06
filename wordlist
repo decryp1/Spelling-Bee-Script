@@ -968,14 +968,9 @@ local wordlist = {
     --["a"] = "onychophagia",
     --["a"] = "hyaluronoglucuronidase",
     ["rbxassetid://99735408544169"] = "congenitalnasalmeningoencephalocele",
+    ["rbxassetid://95605974358599"] = "wow",
     ["aaaaaaaaaaaaaa"] = "aaaaaaaaaaaaaa",
     ["aaaaaaaaaaaaaa"] = "aaaaaaaaaaaaaa",
-    ["aaaaaaaaaaaaaa"] = "aaaaaaaaaaaaaa",
---[[
-rbxassetid://104917409031768
-rbxassetid://95605974358599
-rbxassetid://70591663515081
-]]
     ["aaaaaaaaaaaaaa"] = "aaaaaaaaaaaaaa",
     ["aaaaaaaaaaaaaa"] = "aaaaaaaaaaaaaa",
     ["aaaaaaaaaaaaaa"] = "aaaaaaaaaaaaaa",
